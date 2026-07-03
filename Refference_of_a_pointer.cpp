@@ -1,7 +1,20 @@
 #include <bits/stdc++.h>
 using namespace std;
-int main ()
+
+void fun(int *&p)
 {
-    
+    p = NULL;
+}
+
+int main()
+{
+    int x = 10;
+    int *p = &x;
+    fun(p);
+
+    cout << "In Main" << *p << endl;
+
     return 0;
 }
+
+/* Note : Kono Function er moddher pointer change korle & reference sign diya input nite hobe jodi main function thekeo pete chai. */
